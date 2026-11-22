@@ -3,7 +3,7 @@
   "slug": "atingere",
   "name": "ATINGERE — cărți în braille tactil și audiobook",
   "version": "1.6.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Convertește orice carte (EPUB, TXT, HTML, DOCX, PDF, BRF, imagini) în braille tactil pentru persoane surdo-oarbe sau în audiobook pentru nevăzători. Un singur fișier HTML, fără cont.",
   "egress": [
     {
@@ -52,8 +52,8 @@
   "storageKeys": [
     "atingere.ui"
   ],
-  "sizeBytes": 2548000,
-  "sha256": "09a8c93a14af65dd697f87ae7d1162d0d112b3f60ff3c137fcdce17fc695d8bb",
+  "sizeBytes": 2548060,
+  "sha256": "12561d252722d16c2854e1f88dbe5706bba3e56a4ec84411fedce5d0f62c54d7",
   "csp": {
     "present": true,
     "directives": {
@@ -68,7 +68,8 @@
       "object-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "manifest-src": "'self'"
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'self' data: blob: https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.wasm https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/ https://huggingface.co/Xenova/nllb-200-distilled-600M/ https://*.huggingface.co https://*.hf.co"
