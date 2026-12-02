@@ -57,7 +57,7 @@ Az alkalmazásnak nincs saját szervere, fiókja, statisztikája és követése;
 E funkciók nélkül az alkalmazás nem indít hálózati kéréseket.
 
 ## Licenc
-Saját kód: MIT (lásd [LICENSE](LICENSE)). A harmadik féltől származó összetevők (liblouis, pdf.js és mások) saját licenccel rendelkeznek; lásd [NOTICE.md](NOTICE.md). Az ottani bejegyzések közül néhány „ellenőrzendő” jelölésű (a pykakasiból származtatott kanjitábla, esetleg GPL-3.0; a dokumentálatlan forrású kínai/kantoni táblák; az NLLB-200 modell, CC-BY-NC, kérésre letöltve), és a szerzőnek tisztáznia kell őket, mielőtt az MIT licenc véglegesnek tekinthető.
+Saját kód: Apache-2.0 (lásd [LICENSE](LICENSE)). A harmadik féltől származó összetevők (liblouis, pdf.js és mások) saját licenccel rendelkeznek; lásd [NOTICE.md](NOTICE.md). Az ottani bejegyzések közül néhány „ellenőrzendő” jelölésű (a pykakasiból származtatott kanjitábla, esetleg GPL-3.0; a dokumentálatlan forrású kínai/kantoni táblák; az NLLB-200 modell, CC-BY-NC, kérésre letöltve), és a szerzőnek tisztáznia kell őket, mielőtt az Apache-2.0 licenc véglegesnek tekinthető.
 
 **Licencállapot (tisztázás alatt).** A kandzsi → hiragana tábla (japán) a pykakasiból (GPL-3.0) származik, a pinyin (kínai) és jyutping (kantoni) táblák forrása nincs dokumentálva; az MIT licenccel való összeegyeztethetőségük még nem tisztázott, és **a licenc nem változott**. Addig ezek a táblák a Beállításokban kikapcsolhatók (az alkalmazás többi része, a kanát és a hangult is beleértve, érintetlen). Lehetőségek a szerzőnek: (1) az egész projekt GPL-3.0 alá helyezése; (2) a táblák cseréje megengedő vagy közkincs adatokra (pl. CC0 / Unicode Unihan-ból származtatott, dokumentált forrással); (3) az érintett nyelvek eltávolítása.
 

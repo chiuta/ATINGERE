@@ -64,7 +64,7 @@ The app has no server of its own, no account, no statistics or tracking; books s
 Without these features, the app makes no network requests.
 
 ## License
-Own code: MIT (see [LICENSE](LICENSE)). The third-party components (liblouis, pdf.js and others) have their own licenses; see [NOTICE.md](NOTICE.md). Some entries there are marked "to be verified" (the kanji table derived from pykakasi, possibly GPL-3.0; the Chinese/Cantonese tables with undocumented source; the NLLB-200 model, CC-BY-NC, downloaded on request) and must be clarified by the author before the MIT license is considered final.
+Own code: Apache-2.0 (see [LICENSE](LICENSE)). The third-party components (liblouis, pdf.js and others) have their own licenses; see [NOTICE.md](NOTICE.md). Some entries there are marked "to be verified" (the kanji table derived from pykakasi, possibly GPL-3.0; the Chinese/Cantonese tables with undocumented source; the NLLB-200 model, CC-BY-NC, downloaded on request) and must be clarified by the author before the Apache-2.0 license is considered final.
 
 **Licence status (being resolved).** The kanji → hiragana table (Japanese) is derived from pykakasi (GPL-3.0) and the source of the pinyin (Chinese) and jyutping (Cantonese) tables is not documented; whether they are compatible with the MIT licence is not yet settled and **the licence has not been changed**. Until it is resolved, those tables can be disabled in Settings (the rest of the app, including kana and hangul, is unaffected). Options for the author: (1) license the whole project under GPL-3.0; (2) replace the tables with permissive or public-domain data (e.g. CC0 / Unicode Unihan-derived data with a documented source); (3) remove the affected languages.
 
