@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "atingere",
   "name": "ATINGERE — cărți în braille tactil și audiobook",
-  "version": "1.6.4",
-  "updated": "2026-11-30",
-  "description": "Convertește orice carte (EPUB, TXT, HTML, DOCX, PDF, BRF, imagini) în braille tactil pentru persoane surdo-oarbe sau în audiobook pentru nevăzători. Un singur fișier HTML, fără cont.",
+  "version": "1.6.5",
+  "updated": "2026-12-13",
+  "description": "Convertește orice carte (EPUB, DOCX, PDF, TXT) în braille tactil pentru persoane surdo-oarbe sau în audiobook pentru nevăzători. Un singur fișier, fără cont.",
   "egress": [
     {
       "host": "*.hf.co",
@@ -52,8 +52,8 @@
   "storageKeys": [
     "atingere.ui"
   ],
-  "sizeBytes": 2569940,
-  "sha256": "5ef365888e965f8b0d4e811a42c6c998988a3de97aba3740ac5bd4d308336b37",
+  "sizeBytes": 2572132,
+  "sha256": "4d40c1fcf67ca010f8ffb89c889dfda690c4cb0453880850ddf3d785c5cd5da8",
   "csp": {
     "present": true,
     "directives": {
