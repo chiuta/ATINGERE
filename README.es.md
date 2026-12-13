@@ -36,6 +36,8 @@ Convierte cualquier libro (EPUB, TXT, HTML, DOCX, PDF, BRF, imágenes) en braill
 ## Qué necesita internet
 El OCR (los datos del idioma se descargan una vez; el motor está incluido), los comandos de voz (el servicio del navegador) y la traducción automática. Todo lo demás funciona sin conexión.
 
+**El OCR requiere una descarga la primera vez.** El motor OCR está incluido, pero los datos de idioma (tessdata) no van empaquetados: al usar por primera vez cada idioma de OCR se descargan de `raw.githubusercontent.com` (commit fijado, SHA-256 verificado) y luego los conserva el navegador/service worker. Sin conexión, el OCR solo funciona para los idiomas ya descargados así; las demás funciones no lo necesitan.
+
 ## Límites — lee antes de un uso serio
 (La advertencia de abajo se muestra también en la primera pantalla de la aplicación.)
 - Las tablas braille **no han sido validadas por lectores nativos de braille** y la aplicación **no se ha probado en dispositivos táctiles reales** (vibraciones, pantalla) ni con lectores de pantalla. Las pruebas automáticas verifican la coherencia, no que el texto sea correcto para el lector.

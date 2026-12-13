@@ -36,6 +36,8 @@ Converte qualquer livro (EPUB, TXT, HTML, DOCX, PDF, BRF, imagens) em braille t�
 ## O que precisa de internet
 O OCR (os dados do idioma são descarregados uma vez; o motor está incluído), os comandos de voz (o serviço do navegador) e a tradução automática. Tudo o resto funciona offline.
 
+**O OCR requer uma transferência na primeira utilização.** O motor de OCR está incluído, mas os dados de idioma (tessdata) não vêm empacotados: na primeira utilização de cada idioma de OCR são transferidos de `raw.githubusercontent.com` (commit fixo, SHA-256 verificado) e depois guardados pelo navegador/service worker. Sem ligação, o OCR só funciona para os idiomas já transferidos assim; as outras funções não precisam disso.
+
 ## Limites — leia antes de uma utilização séria
 (O aviso abaixo é também apresentado no primeiro ecrã da aplicação.)
 - As tabelas braille **não foram validadas por leitores nativos de braille** e a aplicação **não foi testada em dispositivos táteis reais** (vibrações, ecrã) nem com leitores de ecrã. Os testes automáticos verificam a coerência, não que o texto esteja correto para o leitor.

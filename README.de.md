@@ -36,6 +36,8 @@ Wandelt jedes Buch (EPUB, TXT, HTML, DOCX, PDF, BRF, Bilder) in taktile Braille-
 ## Was Internet braucht
 OCR (die Sprachdaten werden einmal heruntergeladen; die Engine ist enthalten), Sprachbefehle (der Dienst des Browsers) und die automatische Übersetzung. Alles andere funktioniert offline.
 
+**OCR benötigt beim ersten Gebrauch einen Download.** Die OCR-Engine ist enthalten, die Sprachdaten (tessdata) sind jedoch nicht gebündelt: Bei der ersten Nutzung jeder OCR-Sprache werden sie von `raw.githubusercontent.com` heruntergeladen (festgelegter Commit, SHA-256 geprüft) und danach vom Browser/Service Worker gespeichert. Offline funktioniert OCR nur für bereits so heruntergeladene Sprachen; die übrigen Funktionen brauchen das nicht.
+
 ## Grenzen — vor ernsthafter Nutzung lesen
 (Der folgende Hinweis wird auch auf dem ersten Bildschirm der App angezeigt.)
 - Die Brailletabellen **wurden nicht von muttersprachlichen Braille-Leserinnen und -Lesern validiert**, und die App **wurde nicht auf echten Touchgeräten** (Vibration, Bildschirm) oder mit Screenreadern getestet. Die automatischen Tests prüfen die Konsistenz, nicht, ob der Text für die Leserin oder den Leser richtig ist.

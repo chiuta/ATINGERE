@@ -36,6 +36,8 @@ Convertit n'importe quel livre (EPUB, TXT, HTML, DOCX, PDF, BRF, images) en brai
 ## Ce qui nécessite Internet
 L'OCR (les données de langue sont téléchargées une fois ; le moteur est inclus), les commandes vocales (le service du navigateur) et la traduction automatique. Tout le reste fonctionne hors ligne.
 
+**L'OCR nécessite un téléchargement à la première utilisation.** Le moteur OCR est inclus, mais les données de langue (tessdata) ne sont pas intégrées : à la première utilisation de chaque langue OCR, elles sont téléchargées depuis `raw.githubusercontent.com` (commit figé, SHA-256 vérifié), puis conservées par le navigateur/service worker. Hors ligne, l'OCR ne fonctionne que pour les langues déjà téléchargées ; les autres fonctions n'en ont pas besoin.
+
 ## Limites — à lire avant un usage sérieux
 (L'avertissement ci-dessous est aussi affiché sur le premier écran de l'application.)
 - Les tables braille **n'ont pas été validées par des lecteurs de braille natifs** et l'application **n'a pas été testée sur de vrais appareils tactiles** (vibrations, écran) ni avec des lecteurs d'écran. Les tests automatiques vérifient la cohérence, pas que le texte soit correct pour le lecteur.

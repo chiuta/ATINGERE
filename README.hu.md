@@ -36,6 +36,8 @@ Bármely könyvet (EPUB, TXT, HTML, DOCX, PDF, BRF, képek) tapintható Braille-
 ## Mihez kell internet
 Az OCR-hez (a nyelvi adatok egyszer töltődnek le; a motor benne van), a hangparancsokhoz (a böngésző szolgáltatása) és az automatikus fordításhoz. Minden más offline működik.
 
+**Az OCR az első használatkor letöltést igényel.** Az OCR-motor benne van, de a nyelvi adatok (tessdata) nincsenek becsomagolva: az egyes OCR-nyelvek első használatakor a `raw.githubusercontent.com` címről töltődnek le (rögzített commit, SHA-256-tal ellenőrizve), majd a böngésző/service worker megőrzi őket. Offline az OCR csak az így már letöltött nyelvekkel működik; a többi funkcióhoz nem kell.
+
 ## Korlátok — komoly használat előtt olvasd el
 (Az alábbi figyelmeztetés az alkalmazás első képernyőjén is megjelenik.)
 - A Braille-táblákat **nem ellenőrizték anyanyelvű Braille-olvasók**, és az alkalmazást **nem tesztelték valódi érintőeszközökön** (rezgés, képernyő) vagy képernyőolvasókkal. Az automatikus tesztek a következetességet ellenőrzik, nem azt, hogy a szöveg helyes-e az olvasó számára.

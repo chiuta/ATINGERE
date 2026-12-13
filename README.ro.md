@@ -36,6 +36,8 @@ Convertește orice carte (EPUB, TXT, HTML, DOCX, PDF, BRF, imagini) în braille 
 ## Ce are nevoie de internet
 OCR (datele limbii se descarcă o dată; motorul este inclus), comenzile vocale (serviciul browserului) și traducerea automată. Restul funcționează offline.
 
+**OCR-ul cere o descărcare la prima utilizare.** Motorul OCR este inclus, dar datele de limbă (tessdata) nu sunt împachetate: la prima utilizare a fiecărei limbi OCR se descarcă de pe `raw.githubusercontent.com` (commit fixat, SHA-256 verificat) și apoi sunt păstrate de browser/service worker. Offline, OCR-ul merge doar pentru limbile deja descărcate astfel; celelalte funcții nu au nevoie de el.
+
 ## Limite — citește înainte de utilizare serioasă
 (Avertismentul de mai jos este afișat și pe primul ecran al aplicației.)
 - Tabelele braille **nu au fost validate de cititori nativi de braille** și aplicația **nu a fost testată pe dispozitive tactile reale** (vibrații, ecran) sau cu cititoare de ecran. Testele automate verifică consecvența, nu faptul că textul e corect pentru cititor.
