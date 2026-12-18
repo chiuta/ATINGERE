@@ -52,8 +52,8 @@
   "storageKeys": [
     "atingere.ui"
   ],
-  "sizeBytes": 2603250,
-  "sha256": "3f1bf804801f80f651d6cb4743f8f718ddc57b21bfcff39cc800223f3ed65f62",
+  "sizeBytes": 2604851,
+  "sha256": "bbfe8a7c954afcd7eface898410825747da973e27184e5112dc0e806524b6a01",
   "csp": {
     "present": true,
     "directives": {
