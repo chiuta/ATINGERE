@@ -52,13 +52,13 @@
   "storageKeys": [
     "atingere.ui"
   ],
-  "sizeBytes": 2606186,
-  "sha256": "6aa576096dc14e76edc8ceec157fdbbffa09ed7d3b0ad265440376d6f72cf6f3",
+  "sizeBytes": 2606463,
+  "sha256": "68ded1018ad5524517b232b4ac57064595cdc0e895bdbbf2b4c36bb6139d834c",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "'wasm-unsafe-eval' 'unsafe-eval' 'self' blob: sha256×11",
+      "script-src": "'wasm-unsafe-eval' 'self' blob: sha256×11",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
@@ -132,12 +132,6 @@
     ]
   },
   "selfSerializing": false,
-  "cspExceptions": [
-    {
-      "rule": "script-unsafe-eval",
-      "reason": "liblouis (tabelele braille de grad 2) și motorul său compilat construiesc funcții cu new Function; fără 'unsafe-eval' conversia de grad 2 nu rulează în browser"
-    }
-  ],
   "quality": {
     "scores": {
       "perf": 45,

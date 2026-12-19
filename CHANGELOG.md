@@ -1,5 +1,10 @@
 # Jurnal de modificări — ATINGERE
 
+## 2026-12-19 — CSP fără 'unsafe-eval' (versiunea rămâne 1.6.5)
+
+- Securitate: `'unsafe-eval'` a fost scos din Content-Security-Policy; `script-src` este acum `'wasm-unsafe-eval' 'self' blob:` plus hash-urile scripturilor inline. Îl cerea doar încărcătorul liblouis (braille grad 2), care construia motorul cu `new Function`; motorul se încarcă acum dintr-un script `blob:`, ca pdf.js. `'wasm-unsafe-eval'` și `blob:` rămân (OCR, traducere, pdf.js, liblouis). Excepția `script-unsafe-eval` din `fff.config.json` a fost eliminată.
+- Comportamentul este neschimbat; verificat în Chrome 158 înainte și după, cu rezultate identice și fără încălcări CSP (braille grad 1 și 2, exporturi, audiobook cu voce simulată, TXT/MD/HTML/DOCX/EPUB/PDF, OCR, traducere NLLB, `file://`). Test nou: `tests/csp-no-eval.test.mjs`. Netestat: Firefox, Safari, dispozitive reale.
+
 ## 1.6.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
