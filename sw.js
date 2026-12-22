@@ -1,12 +1,14 @@
 /* fff-pwa v1 · generat de fff-kit/pwa/pwa.mjs · fără cereri externe, fără importScripts */
 'use strict';
 var SLUG = "atingere", VERSION = "1.6.5";
-var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION;   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
+var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.u1';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
 var SHELL = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   /* biblioteci vendorizate mici (offline după prima vizită); cele mari (core OCR 3,9 MB) intră în cache la prima folosire */
   './vendor/tesseract.js@5.1.1/tesseract.min.js', './vendor/tesseract.js@5.1.1/worker.min.js',
   './vendor/transformers@3.8.1/transformers.min.js', './vendor/transformers@3.8.1/ort-wasm-simd-threaded.jsep.mjs'];
 
+/*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
+self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener('install', function (e) {
   e.waitUntil((async function () {
     var c = await caches.open(CACHE);
@@ -15,7 +17,6 @@ self.addEventListener('install', function (e) {
     await c.put('./index.html', r.clone());
     await c.put('./', r);
     await Promise.all(SHELL.map(function (u) { return c.add(new Request(u, {cache: 'reload'})).catch(function () {}); }));
-    await self.skipWaiting();
   })());
 });
 
