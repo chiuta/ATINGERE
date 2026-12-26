@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 1.6.5 · **Ultima actualizare:** 2026-12-13
+**Versiune:** 1.7.0 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** experimental · **Offline:** complet pentru funcțiile de bază; cere internet pentru datele de limbă OCR, comenzile vocale și traducerea automată
 

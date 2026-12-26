@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versão:** 1.6.5 · **Última atualização:** 2026-12-13
+**Versão:** 1.7.0 · **Última atualização:** 2026-12-26
 
 **Estado:** experimental · **Offline:** completo para as funções básicas; requer Internet para os dados de idioma do OCR, os comandos de voz e a tradução automática
 

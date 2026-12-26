@@ -1,5 +1,9 @@
 # Jurnal de modificări — ATINGERE
 
+## 1.7.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## 2026-12-19 — CSP fără 'unsafe-eval' (versiunea rămâne 1.6.5)
 
 - Securitate: `'unsafe-eval'` a fost scos din Content-Security-Policy; `script-src` este acum `'wasm-unsafe-eval' 'self' blob:` plus hash-urile scripturilor inline. Îl cerea doar încărcătorul liblouis (braille grad 2), care construia motorul cu `new Function`; motorul se încarcă acum dintr-un script `blob:`, ca pdf.js. `'wasm-unsafe-eval'` și `blob:` rămân (OCR, traducere, pdf.js, liblouis). Excepția `script-unsafe-eval` din `fff.config.json` a fost eliminată.
